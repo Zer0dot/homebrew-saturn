@@ -1,9 +1,9 @@
 class Saturn < Formula
   desc "Run the Saturn agent visualizer as a local libkrun microVM"
   homepage "https://github.com/Zer0dot/saturn-selfhost"
-  url "https://github.com/Zer0dot/saturn-selfhost/releases/download/selfhost-v0.3.0/saturn-aarch64-apple.tar.gz"
-  version "0.3.0"
-  sha256 "42bb87daa697b9148baff41425895e06983cf27fff19bba5808bf6dc23239880"
+  url "https://github.com/Zer0dot/saturn-selfhost/releases/download/selfhost-v0.3.1/saturn-aarch64-apple.tar.gz"
+  version "0.3.1"
+  sha256 "0c42ef872e0e48a0f95c0fa414616ad22d231999c9a972263be1ab12a4adf25e"
   license "GPL-2.0-only"
 
   depends_on :macos
